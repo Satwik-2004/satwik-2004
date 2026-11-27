@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Satwik
@@ -17,9 +18,9 @@
 
 Computer Science student and Ex-SDE Intern at **Techxpert**, building production-grade full-stack applications. I care deeply about clean architecture, readable code, and interfaces that feel great to use.
 
-- 🏢 While interning at **Techxpert** I was building enterprise web apps used in real production environments
-- 🌱 Growing in **system design**, **TypeScript**, and **backend architecture**
-- 🎯 Actively looking for **full-time SDE roles** — available from mid-2026
+- 🏢 While interning at **Techxpert**, I worked on enterprise web applications used in production environments.
+- 🌱 Growing in **system design**, **TypeScript**, and **backend architecture**.
+- 🎯 Actively looking for **full-time SDE roles**.
 
 ---
 
@@ -41,7 +42,7 @@ Computer Science student and Ex-SDE Intern at **Techxpert**, building production
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Databases**
+**Databases & Data**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -69,9 +70,11 @@ Computer Science student and Ex-SDE Intern at **Techxpert**, building production
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Satwik-2004&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180" src="./profile/stats.svg" />
+
 &nbsp;&nbsp;
-<img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Satwik-2004&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img height="180" src="./profile/top-langs.svg" />
 
 </div>
 
